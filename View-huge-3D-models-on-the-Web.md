@@ -16,7 +16,7 @@ import {GLTFBigModelsPlugin} from "../../../src/viewer/plugins/GLTFBigModelsPlug
 
 // Create a Viewer
 const viewer = new Viewer({
-    canvasId: "glcanvas"
+    canvasId: "myCanvas"
 });
 
 // Create a plugin to load massive glTF models
