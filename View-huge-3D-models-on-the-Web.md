@@ -1,4 +1,4 @@
-The xeokit SDK is able to load and render models that contain very large numbers of objects, making it suitable for real-world applications in BIM and CAD, where models are typically very highly detailed.
+The xeokit SDK is able to load and render models that contain very large numbers of objects, making it suitable for real-world applications in BIM and CAD.
 
 It achieves this through custom plugins for xeogl.
 
