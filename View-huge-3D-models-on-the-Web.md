@@ -14,19 +14,21 @@ The JavaScript below shows a minimal example of how to load a huge glTF model in
 import {Viewer} from "../../../src/viewer/Viewer.js";
 import {GLTFBigModelsPlugin} from "../../../src/viewer/plugins/GLTFBigModelsPlugin/GLTFBigModelsPlugin.js";
 
+// Create a Viewer
 const viewer = new Viewer({
     canvasId: "glcanvas"
 });
 
+// Create a plugin to load massive glTF models
 const plugin = new GLTFBigModelsPlugin(viewer);
   
+// Load a model
 const model = plugin.load({
     id: "myMassiveModel",
     src: "models/myMassiveModel.gltf"
 });
 
-viewer.scene.camera.orbitPitch(20);
-
+// Fit the camera to the model
 model.on("loaded", () => {
     viewer.cameraFlight.flyTo(model);
 });
