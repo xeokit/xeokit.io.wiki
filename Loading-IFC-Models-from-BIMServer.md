@@ -49,6 +49,7 @@ Add a ````BIMSServerModelsPlugin```` to our ````Viewer````, configured with the 
 const bimServerModelsPlugin = new BIMServerModelsPlugin(viewer, {
     bimServerAPI: bimServerAPI
 });
+````
 
 Initialize the ````BIMServerClient```` and login to the BIMServer:
 
