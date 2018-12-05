@@ -90,7 +90,7 @@ Having found our project, we'll now use the ````BIMServerModelsPlugin```` to loa
                 scale: [0.001, 0.001, 0.001],    // Downside the model a bit
                 rotation: [-90, 0, 0],           // Model has Z+ axis as "up"
                 edges: true,                     // Emphasize edges
-                lambertMaterials: true           // Fast flat shaded rendering (default)
+                lambertMaterials: true           // Fast flat shading (default)
             });
 ````
 That's going to give us a new ````xeogl.Model```` instance.
