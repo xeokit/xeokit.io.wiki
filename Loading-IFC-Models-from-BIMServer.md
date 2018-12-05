@@ -1,4 +1,6 @@
-## Install BIMServer
+In this tutorial, you'll learn how to load an IFC model from BIMServer into a xeokit Viewer. We're not going to describe how to set up the BIMServer, or how to load IFC models into it, since there's already a good guide for that in the BIMServer wiki. 
+
+## Set up a BIMServer
 
 To get a BIMServer instance running, follow the [BIMServer Get Started Quick Guide](https://github.com/opensourceBIM/BIMserver/wiki/Get-Started-Quick-Guide).
 
@@ -67,7 +69,11 @@ With our project ID, find that project within BIMServer:
         }, (project) => {
 ````
 
-Having found our project, use the ````BIMServerModelsPlugin```` to load its latest revision model into our ````Viewer````:
+Having found our project, we'll now use the ````BIMServerModelsPlugin```` to load its latest revision model into our ````Viewer````. We're also going to provide these loading parameters:
+
+ * ````scale```` to downsize the model, since it's very large and probably won't fit within the default xeogl perspective projection volume,
+ * ```rotation```` to flip it 90 degrees, since this particular model is for a World coordinate system in which +Z is "up", and xeogl's "up" direction is the +Y axis by default, and
+ * ````edges```` to emphasize the model's edges.
 
 ````javascript
             const roid = project.lastRevisionId;
