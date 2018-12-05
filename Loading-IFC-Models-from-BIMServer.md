@@ -10,40 +10,61 @@ Upload an IFC model into BIMServer, as explained in the Guide. Take note of its 
 
 For this example, we'll assume that our BIMServer is serving content on port ````8082```` and that our new project has ID ````131073````.
 
+First, we'll import the BIMServer client API from the BIMServer itself:
+
 ````javascript
 import BimServerClient from "http://localhost:8082/apps/bimserverjavascriptapi/bimserverclient.js";
+````
+
+Next, we'll import the xeokit Viewer class and BIMSServerModelsPlugin:
+
+````javascript
 import {Viewer} from "../../../src/viewer/Viewer.js";
 import {BIMServerModelsPlugin} from "../../../src/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js";
+````
 
-const bimServerAddress = "http://localhost:8082";
-const username = "admin@bimserver.org";
-const password = "admin";
-const poid = 131073;
+Create a xeokit Viewer:
 
-// Create a Viewer
+````javascript
 const viewer = new Viewer({});
+````
 
-// Create a BIMServer client
-const bimServerAPI = new BimServerClient(bimServerAddress);
+Create a BIMServerClient, connected to our BIMServer:
 
-// Add a BIMServerModelsPlugin that uses the client
+````javascript
+const bimServerAPI = new BimServerClient("http://localhost:8082");
+````
+
+Add a BIMSServerModelsPlugin to our Viewer, configured with the BIMServerClient:
+
+````javascript
 const bimServerModelsPlugin = new BIMServerModelsPlugin(viewer, {
     bimServerAPI: bimServerAPI
 });
 
-// Initialize the BIMServer client
+Initialize the BIMServerClient and login to the BIMServer:
+
+````javascript
 bimServerAPI.init(() => {
 
-    // Login to BIMServer
-    bimServerAPI.login(username, password, () => {
+const username = "admin@bimserver.org";
+const password = "admin";
 
-        // Query a project by ID
+    bimServerAPI.login(username, password, () => {
+````
+
+With our project ID, find that project within BIMServer:
+
+````javascript
+        const poid = 131073;
+
         bimServerAPI.call("ServiceInterface", "getProjectByPoid", {
             poid: poid
         }, (project) => {
+````
+Having found our project, use the BIMServerModelsPlugin to load its latest revision model into our Viewer:
 
-            // Load the latest revision of the project
-
+````javascript
             const roid = project.lastRevisionId;
             const schema = project.schema;
 
@@ -56,7 +77,12 @@ bimServerAPI.init(() => {
                 rotation: [-90, 0, 0],          // Model has Z+ axis as "up"
                 edges: true                     // Emphasize edges
             });
+````
+That's going to give us a ````xeogl.Model````.
 
+Finally, using a callback that's fired when the ````xeogl.Model```` has loaded, fit the Viewer's camera to the model:
+
+````javascript
             const scene = viewer.scene;  // xeogl.Scene
             const camera = scene.camera; // xeogl.Camera
 
