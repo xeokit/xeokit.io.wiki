@@ -72,7 +72,7 @@ With our project ID, find that project within BIMServer:
 Having found our project, we'll now use the ````BIMServerModelsPlugin```` to load its latest revision model into our ````Viewer````. We're also going to provide these loading parameters:
 
  * ````scale```` to downsize the model, since it's very large and probably won't fit within the default xeogl perspective projection volume,
- * ```rotation```` to flip it 90 degrees, since this particular model is for a World coordinate system in which +Z is "up", and xeogl's "up" direction is the +Y axis by default, and
+ * ````rotation```` to flip it 90 degrees, since this particular model is for a World coordinate system in which +Z is "up", and xeogl's "up" direction is the +Y axis by default, and
  * ````edges```` to emphasize the model's edges.
 
 ````javascript
