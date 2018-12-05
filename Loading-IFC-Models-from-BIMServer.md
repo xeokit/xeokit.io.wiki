@@ -15,14 +15,16 @@ For this example, we'll assume that our BIMServer is serving content on port ```
 First, we'll import the BIMServerClient API from the BIMServer itself:
 
 ````javascript
-import BimServerClient from "http://localhost:8082/apps/bimserverjavascriptapi/bimserverclient.js";
+import BimServerClient from 
+    "http://localhost:8082/apps/bimserverjavascriptapi/bimserverclient.js";
 ````
 
 Next, we'll import the xeokit ````Viewer```` and ````BIMSServerModelsPlugin```` classes:
 
 ````javascript
 import {Viewer} from "./src/viewer/Viewer.js";
-import {BIMServerModelsPlugin} from "./src/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js";
+import {BIMServerModelsPlugin} from 
+    "./src/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js";
 ````
 
 Create a xeokit ````Viewer````:
