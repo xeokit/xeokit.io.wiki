@@ -56,8 +56,8 @@ Initialize the ````BIMServerClient```` and login to the BIMServer:
 ````javascript
 bimServerAPI.init(() => {
 
-const username = "admin@bimserver.org";
-const password = "admin";
+    const username = "admin@bimserver.org";
+    const password = "admin";
 
     bimServerAPI.login(username, password, () => {
 ````
