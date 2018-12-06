@@ -6,7 +6,7 @@ At the heart of the SDK is the xeokit [Viewer](http://xeokit.io/docs/class/viewe
 acts as a container for xeokit [Plugin](http://xeokit.io/docs/class/viewer/Plugin.js~Plugin.html) subclasses that extend the capabilities of the Viewer.
 
 The xeokit-sdk comes with many useful plugins to get you started, such as the 
-[GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) that loads glTF, and the [BIMServerModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html) that loads models from [BIMSerevr](http://bimserver.org), plus many more.
+[GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) that loads glTF, and the [BIMServerModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html) that loads models from [BIMServer](http://bimserver.org), plus many more.
 
 Need a custom plugin? That's where [xeolabs](http://xeolabs.com) can help - get in touch to discuss your requirements.
 
