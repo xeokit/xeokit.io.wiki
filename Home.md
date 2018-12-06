@@ -5,4 +5,4 @@
 
 * [Loading glTF Models]()
 * [Loading IFC Models from BIMServer](https://github.com/xeolabs/xeokit.io/wiki/Loading-IFC-Models-from-BIMServer)
-* [Writing a Plugin]()
+* [Developing a Plugin]()
