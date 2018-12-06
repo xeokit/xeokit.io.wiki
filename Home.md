@@ -1,1 +1,5 @@
 * [Introduction to the xeokit SDK](https://github.com/xeolabs/xeokit.io/wiki/Introduction-to-the-xeokit-SDK)
+
+## Tutorials
+
+* [Loading IFC Models from BIMServer](https://github.com/xeolabs/xeokit.io/wiki/Loading-IFC-Models-from-BIMServer)
