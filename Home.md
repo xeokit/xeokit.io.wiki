@@ -10,11 +10,11 @@ The xeokit-sdk comes with many useful plugins to get you started, such as the
 
 Need a custom plugin? That's where [xeolabs](http://xeolabs.com) can help - get in touch to discuss your requirements.
 
-### Examples
+# Examples
 
 These examples show a quick preview of what you can do with the xeokit-sdk.
 
-#### 1. Load multiple glTF models
+## Example 1: Loading Multiple glTF Models
 
 ````javascript
 import {Viewer} from "../../../src/viewer/Viewer.js";
@@ -56,11 +56,11 @@ structure.on("loaded", () => {
 });
 ````
 
-#### 2. Loading models from BIMServer
+## Example 2: Loading a Model from BIMServer
 
-The [BIMServerModels]() plugin loads models from a [BIMServer](http://bimserver.org).
+The [BIMServerModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html) plugin loads models from a [BIMServer](http://bimserver.org).
 
-For each model loaded, BIMServerModelsPlugin creates a [xeogl.Model](http://xeogl.org/docs/classes/Model.html) within its Viewer's [xeogl.Scene](http://xeogl.org/docs/classes/Scene.html). You can load multiple models into the same Viewer, giving each its own position, scale and orientation. You can also load multiple copies of the same model.
+For each model loaded, BIMServerModelsPlugin creates a [xeogl.Model](http://xeogl.org/docs/classes/Model.html) within its [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html)'s [xeogl.Scene](http://xeogl.org/docs/classes/Scene.html). You can load multiple models into the same Viewer, giving each its own position, scale and orientation. You can also load multiple copies of the same model.
 
 A BIMServerModelsPlugin is configured with a BIMServerClient, which is a class provided by the BIMServer JavaScript API that provides a client interface through which you can query BIMServer and download models. We use that class to query BIMServer's database, while BIMServerModelsPlugin uses it to download models.
  
