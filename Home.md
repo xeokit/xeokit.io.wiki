@@ -1,5 +1,5 @@
 * [Introduction to the xeokit SDK](https://github.com/xeolabs/xeokit.io/wiki/Introduction-to-the-xeokit-SDK)
-* [Licensing](https://github.com/xeolabs/xeokit.io/wiki/Licensing)
+* [SDK End User Licensing Agreement](https://github.com/xeolabs/xeokit.io/wiki/Licensing)
 
 ## Tutorials
 
