@@ -1,6 +1,6 @@
 # Overview
 
-The **xeokit-sdk** is an [EULA-licensed](https://github.com/xeolabs/xeokit.io/wiki/License) software development kit from [xeolabs](http://xeolabs.com) for developing high-performance Web-based 3D visualization applications on the open source [xeogl](http://xeogl.org) WebGL library.
+The **xeokit-sdk** is an [EULA-licensed](https://github.com/xeolabs/xeokit.io/wiki/xeokit-SDK-End-User-License) software development kit from [xeolabs](http://xeolabs.com) for developing high-performance Web-based 3D visualization applications on the open source [xeogl](http://xeogl.org) WebGL library.
 
 At the heart of the SDK is the xeokit [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html) class, which wraps a [xeogl.Scene](http://xeogl.org/docs/classes/Scene.html) and
 acts as a container for xeokit [Plugin](http://xeokit.io/docs/class/viewer/Plugin.js~Plugin.html) subclasses that extend the capabilities of the Viewer.
