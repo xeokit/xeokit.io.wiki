@@ -5,7 +5,7 @@ Welcome to the wiki for the xeokit-sdk, a software development kit from [xeolabs
 * [API Documentation](http://xeokit.io/docs/)
 * [Features](https://github.com/xeolabs/xeokit.io/wiki/Features)
 * [Demos](https://github.com/xeolabs/xeokit.io/wiki/Demos)
-* [End User License](https://github.com/xeolabs/xeokit.io/wiki/SDK-End-User-License)
+* [License](https://github.com/xeolabs/xeokit.io/wiki/License)
 
 ## Tutorials
 
