@@ -1,7 +1,10 @@
 ![](http://xeokit.io/img/docs/BCFViewpointsPlugin/bcfier-200x200.png)
 
+## Contents
+
 - [Introduction](#introduction)
 - [Saving a viewpoint](#saving-a-viewpoint)
+- [Viewpoint JSON](#viewpoint-json)
 - [Loading a viewpoint](#loading-a-viewpoint)
 - [Conclusion](#conclusion)
 
@@ -13,7 +16,7 @@ In this tutorial you'll learn how to use the xeokit SDK's [BCFViewpointsPlugin](
 
 The BCFViewpointsPlugin conforms to the [BCF Version 2.1](https://github.com/buildingSMART/BCF-API) specification.
 
-## Saving a viewpoint
+## Saving a Viewpoint
 
 In the first example, we'll use a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) to load the Schependomlaan model from a glTF file and a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html) to slice it in half to create a cross-section view. Then, when the model has loaded, we'll arrange the camera, select eight elements, and use the [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) to save a BCF viewpoint.
 
@@ -88,6 +91,8 @@ Our scene appears as shown below. Note the cross-section view created by the [Cl
 
 ![](http://xeokit.io/img/docs/BCFViewpointsPlugin/bcfViewpointSave.png)
 
+## Viewpoint JSON
+
 The JSON BCF viewpoint we captured is shown below. The viewpoint contains camera state for perspective and orthographic projects, the clip plane, the selection state of those eight elements we selected, and a data URI containing a snapshot of the Viewer's canvas (truncated for brevity).
 
 ````json
@@ -156,7 +161,7 @@ The JSON BCF viewpoint we captured is shown below. The viewpoint contains camera
     }
 }
 ````
-## Loading a viewpoint
+## Loading a Viewpoint
 
 In our second example, we'll create another [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html) with a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) that loads the same Schependomlaan glTF, and a [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) that loads our JSON BCF viewpoint once the model has loaded. 
 
