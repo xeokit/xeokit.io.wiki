@@ -1,4 +1,4 @@
-![](http://xeokit.io/img/docs/3DXMLModelsPlugin/3dxml-logo.png)
+![](http://xeokit.io/img/docs/XML3DModelsPlugin/gear-static.gif)
 
 ## Contents
 
