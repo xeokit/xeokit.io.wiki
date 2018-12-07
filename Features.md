@@ -18,5 +18,6 @@ Use an extensible set of tools to create and share custom views and presentation
  * [Camera Animation Paths]()
  * [BCF Viewpoints]()
  * [Bookmarks]()
+ * [Snapshots]()
  * [Dynamic Light Sources]()
  
