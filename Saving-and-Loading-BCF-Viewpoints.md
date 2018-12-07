@@ -69,7 +69,7 @@ model.on("loaded", () => {
     console.log(JSON.stringify(viewpoint, null, "  "));
 });
 ````
-Our scene appears as shown below - note the cross-section view created by the ClipsPlugin, and the eight selected objects rendered green.
+Our scene appears as shown below. Note the cross-section view created by the ClipsPlugin, and the eight selected objects rendered green.
 
 ![](http://xeokit.io/img/docs/BCFViewpointsPlugin/bcfViewpointSave.png)
 
