@@ -6,7 +6,7 @@ The BCFViewpointsPlugin conforms to the [BCF Version 2.1](https://github.com/bui
 
 ## Saving a viewpoint
 
-In the first example, we'll use a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) to load the Schependomlaan model from a glTF file and a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html) to slice it in half to create a cross-section view. Then, when the model has loaded, we'll arrange the camera, select eight elements, then use the [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) to save a BCF viewpoint.
+In the first example, we'll use a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) to load the Schependomlaan model from a glTF file and a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html) to slice it in half to create a cross-section view. Then, when the model has loaded, we'll arrange the camera, select eight elements, and use the [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) to save a BCF viewpoint.
 
 ````javascript
 import {Viewer} from "../../../src/viewer/Viewer.js";
@@ -75,7 +75,7 @@ model.on("loaded", () => {
     console.log(JSON.stringify(viewpoint, null, "  "));
 });
 ````
-Our scene appears as shown below. Note the cross-section view created by the ClipsPlugin, and the eight selected objects rendered green.
+Our scene appears as shown below. Note the cross-section view created by the [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html), and the eight selected objects rendered green.
 
 ![](http://xeokit.io/img/docs/BCFViewpointsPlugin/bcfViewpointSave.png)
 
@@ -149,7 +149,7 @@ The JSON BCF viewpoint we captured is shown below. The viewpoint contains camera
 ````
 ## Loading a viewpoint
 
-In our second example, we'll create another [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html with a (http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) that loads the same Schependomlaan glTF, and a [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) that loads our JSON BCF viewpoint once the model has loaded. 
+In our second example, we'll create another [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html) with a (http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) that loads the same Schependomlaan glTF, and a [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) that loads our JSON BCF viewpoint once the model has loaded. 
 
 Note that the second Viewer does not need a (http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html), since the BCFViewpointsPlugin creates the [xeogl.Clip](http://xeogl.org/docs/classes/Clip.html] directly within the Viewer's [xeogl.Scene](http://xeogl.org/docs/classes/Clip.html). The ClipsPlugin just provides a layer of convenience around that functionality, along with the ability to capture and restore ````xeogl.Clip```` instances to and from Viewer bookmarks.
 
