@@ -11,13 +11,13 @@ In the first example, we'll use a [GLTFModelsPlugin](http://xeokit.io/docs/class
 ````javascript
 import {Viewer} from "../../../src/viewer/Viewer.js";
 import {GLTFModelsPlugin} from 
-"../../../src/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js";
+    "../../../src/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js";
 
 import {ClipsPlugin} from 
-"../../../src/viewer/plugins/ClipsPlugin/ClipsPlugin.js";
+    "../../../src/viewer/plugins/ClipsPlugin/ClipsPlugin.js";
 
 import {BCFViewpointsPlugin} from 
-"../../../src/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js";
+    "../../../src/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js";
 
 // Create a xeokit Viewer
 const viewer = new Viewer({
