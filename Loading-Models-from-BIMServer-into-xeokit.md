@@ -17,7 +17,7 @@ To get a BIMServer instance running, follow the [BIMServer Get Started Quick Gui
 
 ## Upload an IFC Model
 
-Upload an IFC model into BIMServer, as explained in the Guide. Take note of its **project ID**.
+For this tutorial, we'll upload the IFC model from the [Schependomlaan dataset](http://openbimstandards.org/schependomlaan/) into BIMServer, as explained in the Guide. Take note of its **project ID**.
 
 ## Create a xeokit Viewer
 
