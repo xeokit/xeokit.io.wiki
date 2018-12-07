@@ -1,4 +1,4 @@
-![](http:///xeokit.io/img/docs/GLTFModelsPlugin/gltf-logo.png)
+![](http://xeokit.io/img/docs/GLTFModelsPlugin/gltf-logo.png)
 
 ## Contents
 
