@@ -1,3 +1,10 @@
+- [Introduction](#introduction)
+- [Saving a viewpoint](#saving-a-viewpoint)
+- [Loading a viewpoint](#loading-a-viewpoint)
+- [Conclusion](#conclusion)
+
+## Introduction
+
 The BIM Collaboration Format (BCF) is a buildingSMART standard that defines an interface for exchanging information between BIM software systems, usually to raise issues, provide answers and make comments about a building model.  
 
 In this tutorial you'll learn how to use the xeokit SDK's [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) to save a JSON BCF viewpoint from one [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html), and then load it into a second Viewer.
@@ -254,4 +261,4 @@ model.on("loaded", () => {
 
 ## Conclusion
 
-In this tutorial, we created a [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html) that loads a glTF model using a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html), with a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html) that creates a cross-section view of the model, and a [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) that saves the view to a JSON BCF viewpoint. We then created a second Viewer, also with a GLTFModelsPlugin that loads the model, with a BCFViewpointsPlugin that loads the JSON BCF viewpoint.
+In this tutorial, we created a [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html) that loads a glTF model using a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html), with a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html) that creates a cross-section view of the model, and a [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) that saves the view to a JSON BCF viewpoint. We then created a second Viewer, also with a GLTFModelsPlugin that loads the model, and a BCFViewpointsPlugin that loads the JSON BCF viewpoint to restore the view that was saved from the first Viewer.
