@@ -24,7 +24,7 @@ View and interact with large 3D models right in your browser. Load multiple mode
 
 Use an extensible set of tools to create and share custom views and presentations.
 
- * [Annnotations]()
+ * [Annotations]()
  * [Cross Sections]()
  * [Camera Animation]()
  * [BCF Viewpoints]()
