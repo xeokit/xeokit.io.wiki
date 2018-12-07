@@ -1,9 +1,9 @@
 ## SDK
 
-* [WebGL 1]()
-* [xeogl]()
-* [Plugins]()
-* [Huge models]()
+* [Uses WebGL 1]()
+* [Built on xeogl]()
+* [Extensible via plugins]()
+* [Loads huge models]()
 * [Source code]()
 
 ## Model Formats
@@ -26,7 +26,9 @@ Use an extensible set of tools to create and share custom views and presentation
  * [Camera Animation Paths]()
  * [BCF Viewpoints]()
  * [Bookmarks]()
- * [Snapshots]()
+ * [Canvas snapshots]()
+ * [First-person camera]()
+
 
 ## Effects
 
