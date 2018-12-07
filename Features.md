@@ -19,5 +19,10 @@ Use an extensible set of tools to create and share custom views and presentation
  * [BCF Viewpoints]()
  * [Bookmarks]()
  * [Snapshots]()
+
+## Effects
+
+ * [Skyboxes]()
+ * [Ghosting, highlighting, wireframe]()
+ * [Physically-bases materials]()
  * [Dynamic Light Sources]()
- 
