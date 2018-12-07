@@ -1,4 +1,4 @@
-![](http://xeokit.io/img/docs/BCFViewpointsPlugin/bcf-logo.jpg)
+![](http://xeokit.io/img/docs/BCFViewpointsPlugin/bcf-support-logo.jpg)
 
 - [Introduction](#introduction)
 - [Saving a viewpoint](#saving-a-viewpoint)
