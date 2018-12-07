@@ -28,7 +28,7 @@ Use an extensible set of tools to create and share custom views and presentation
  * [Bookmarks]()
  * [Canvas snapshots]()
  * [First-person camera]()
-
+ * [3D Picking, raycasting]()
 
 ## Effects
 
