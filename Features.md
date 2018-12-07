@@ -11,7 +11,7 @@ An extensible software development kit for developing high-performance Web-based
 
 ## Model Formats
 
-View and interact with large 3D models right in your browser. Load multiple models from several formats, into the same viewer.
+View and interact with large 3D models right in your browser. Load multiple models from several different formats.
 
 * [BIMServer](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)
 * [glTF](https://github.com/xeolabs/xeokit.io/wiki/Loading-glTF-Models-into-xeokit)
