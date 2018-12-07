@@ -1,3 +1,14 @@
+![](http://xeokit.io/img/docs/BIMServerModelsPlugin/bimsurfer.png)
+
+## Contents
+- [Introduction](#introduction)
+- [Set up a BIMServer](#set-up-a-bimserver)
+- [Upload an IFC Model](#upload-an-ifc-model)
+- [Create a xeokit Viewer](#create-a-xeokit-viewer)
+- [Conclusion](#conclusion)
+
+## Introduction
+
 In this tutorial, you'll learn how to load an IFC model from BIMServer into a xeokit Viewer. We're not going to describe how to set up the BIMServer, or how to load IFC models into it, since there's already a good guide for that in the BIMServer wiki (see link below).
 
 ## Set up a BIMServer
@@ -19,7 +30,7 @@ import BimServerClient from
     "http://localhost:8082/apps/bimserverjavascriptapi/bimserverclient.js";
 ````
 
-Next, we'll import the xeokit ````Viewer```` and ````BIMSServerModelsPlugin```` classes:
+Next, we'll import the xeokit ````Viewer```` and ````BIMServerModelsPlugin```` classes:
 
 ````javascript
 import {Viewer} from "./src/viewer/Viewer.js";
