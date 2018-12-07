@@ -1,4 +1,4 @@
-## Load Multiple File Formats
+## Model Formats
 
 View and interact with large 3D models right in your browser, loading multiple models from several formats.
 
@@ -9,7 +9,7 @@ View and interact with large 3D models right in your browser, loading multiple m
 * [STL]()
 * [and more..]()
 
-## Tools for 
+## Tools
 
 Use an extensible set of tools to create and share custom views and presentations.
 
