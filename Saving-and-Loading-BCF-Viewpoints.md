@@ -6,7 +6,7 @@ The BCFViewpointsPlugin conforms to the [BCF Version 2.1](https://github.com/bui
 
 ## Saving a viewpoint
 
-In the first example, we'll use a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) to load a model from a glTF file and a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html) to slice it in half to create a cross-section view. Then, when the model has loaded, we'll arrange the camera, select eight elements, then use the BCFViewpointsPlugin to save a BCF viewpoint.
+In the first example, we'll use a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) to load the Schependomlaan model from a glTF file and a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html) to slice it in half to create a cross-section view. Then, when the model has loaded, we'll arrange the camera, select eight elements, then use the BCFViewpointsPlugin to save a BCF viewpoint.
 
 ````javascript
 import {Viewer} from "../../../src/viewer/Viewer.js";
