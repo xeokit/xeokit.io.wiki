@@ -4,6 +4,8 @@ In this tutorial you'll learn how to use the xeokit SDK's [BCFViewpointsPlugin](
 
 The BCFViewpointsPlugin conforms to the [BCF Version 2.1](https://github.com/buildingSMART/BCF-API) specification.
 
+## Saving a viewpoint
+
 In the first example, we'll use a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) to load a model from a glTF file, then once that model has loaded, we'll arrange the camera, select a couple of elements, then use the BCFViewpointsPlugin to save a viewpoint.
 
 ````javascript
@@ -38,3 +40,5 @@ model.on("loaded", () => {
     console.log(JSON.stringify(viewpoint, null, "\t"));
 });
 ````
+
+## Loading a viewpoint
