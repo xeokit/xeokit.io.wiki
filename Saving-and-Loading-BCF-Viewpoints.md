@@ -160,7 +160,7 @@ The JSON BCF viewpoint we captured is shown below. The viewpoint contains camera
 
 In our second example, we'll create another [Viewer](http://xeokit.io/docs/class/viewer/Viewer.js~Viewer.html) with a [GLTFModelsPlugin](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) that loads the same Schependomlaan glTF, and a [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) that loads our JSON BCF viewpoint once the model has loaded. 
 
-Note that the second Viewer does not need a (http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html), since the BCFViewpointsPlugin creates the [xeogl.Clip](http://xeogl.org/docs/classes/Clip.html] directly within the Viewer's [xeogl.Scene](http://xeogl.org/docs/classes/Clip.html). The ClipsPlugin just provides a layer of convenience around that functionality, along with the ability to capture and restore ````xeogl.Clip```` instances to and from Viewer bookmarks.
+Note that the second Viewer does not need a [ClipsPlugin](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html), since the BCFViewpointsPlugin creates the [xeogl.Clip](http://xeogl.org/docs/classes/Clip.html] directly within the Viewer's [xeogl.Scene](http://xeogl.org/docs/classes/Clip.html). The ClipsPlugin just provides a layer of convenience around that functionality, along with the ability to capture and restore ````xeogl.Clip```` instances to and from Viewer bookmarks.
 
 ````javascript
 
