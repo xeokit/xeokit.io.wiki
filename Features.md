@@ -24,5 +24,5 @@ Use an extensible set of tools to create and share custom views and presentation
 
  * [Skyboxes]()
  * [Ghosting, highlighting, wireframe]()
- * [Physically-bases materials]()
+ * [Physically-based materials]()
  * [Dynamic Light Sources]()
