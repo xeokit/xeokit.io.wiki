@@ -73,7 +73,7 @@ Our scene appears as shown below - note the cross-section view created by the Cl
 
 ![](http://xeokit.io/img/docs/BCFViewpointsPlugin/bcfViewpointSave.png)
 
-The JSON BCF viewpoint looks like this:
+The JSON BCF viewpoint we captured is shown below. The viewpoint contains camera state for perspective and orthographic projects, the clip plane, the selection state of those eight elements we selected, and a data URI containing a snapshot of the Viewer's canvas (truncated for brevity).
 
 ````json
 {
