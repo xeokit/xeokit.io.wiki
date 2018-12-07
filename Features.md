@@ -2,8 +2,8 @@
 
 An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
 
-* [Runs on WebGL 1]()
 * [Built on xeogl]()
+* [Runs on WebGL 1]()
 * [Written in ECMA6]()
 * [Extensible via plugins]()
 * [Loads huge models]()
