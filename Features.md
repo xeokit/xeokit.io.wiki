@@ -7,7 +7,7 @@ An extensible software development kit for developing high-performance Web-based
 * [Written in ECMA6]()
 * [Extensible via plugins]()
 * [Loads huge models]()
-* [Source code access]()
+* [Full source code]()
 
 ## Model Formats
 
