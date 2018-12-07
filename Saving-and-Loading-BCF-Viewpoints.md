@@ -46,39 +46,15 @@ The JSON BCF viewpoint looks like this:
 ````json
 {
   "perspective_camera": {
-    "camera_view_point": {
-      "x": 35.40,
-      "y": 21.89,
-      "z": 12.10
-    },
-    "camera_direction": {
-      "x": 10.97,
-      "y": 5.82,
-      "z": -11.22
-    },
-    "camera_up_vector": {
-      "x": -0.31,
-      "y": 0.89,
-      "z": -0.28
-    },
+    "camera_view_point": { "x": 35.40, "y": 21.89, "z": 12.10 },
+    "camera_direction": { "x": 10.97, "y": 5.82, "z": -11.22 },
+    "camera_up_vector": { "x": -0.31, "y": 0.89, "z": -0.28 },
     "field_of_view": 60
   },
   "orthogonal_camera": {
-    "camera_view_point": {
-      "x": 35.40,
-      "y": 21.89,
-      "z": 12.10
-    },
-    "camera_direction": {
-      "x": 10.97,
-      "y": 5.82,
-      "z": -11.22
-    },
-    "camera_up_vector": {
-      "x": -0.31,
-      "y": 0.89,
-      "z": -0.28
-    },
+    "camera_view_point": { "x": 35.40, "y": 21.89, "z": 12.10 },
+    "camera_direction": { "x": 10.97, "y": 5.82, "z": -11.22 },
+    "camera_up_vector": { "x": -0.31, "y": 0.89, "z": -0.28 },
     "view_to_world_scale": 1
   },
   "lines": [],
