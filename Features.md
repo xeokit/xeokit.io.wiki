@@ -8,6 +8,7 @@ An extensible software development kit for developing high-performance Web-based
 * [Extensible via plugins]()
 * [Loads huge models]()
 * [Full source code]()
+* [EULA License]()
 
 ## Model Formats
 
