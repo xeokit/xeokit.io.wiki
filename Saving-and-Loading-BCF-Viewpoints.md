@@ -77,48 +77,68 @@ The JSON BCF viewpoint looks like this:
 
 ````json
 {
-  "perspective_camera": {
-    "camera_view_point": { "x": 35.40, "y": 21.89, "z": 12.10 },
-    "camera_direction": { "x": 10.97, "y": 5.82, "z": -11.22 },
-    "camera_up_vector": { "x": -0.31, "y": 0.89, "z": -0.28 },
-    "field_of_view": 60
-  },
-  "orthogonal_camera": {
-    "camera_view_point": { "x": 35.40, "y": 21.89, "z": 12.10 },
-    "camera_direction": { "x": 10.97, "y": 5.82, "z": -11.22 },
-    "camera_up_vector": { "x": -0.31, "y": 0.89, "z": -0.28 },
-    "view_to_world_scale": 1
-  },
-  "lines": [],
-  "bitmaps": [],
-  "clipping_planes": [],
-  "components": {
-    "visibility": {
-      "view_setup_hints": {
-        "spaces_visible": false,
-        "space_boundaries_visible": false,
-        "openings_visible": false
-      },
-      "exceptions": [],
-      "default_visibility": true
+    "perspective_camera": {
+        "camera_view_point": {"x": 35.40, "y": 21.89, "z": 12.10},
+        "camera_direction": {"x": 10.97, "y": 5.82, "z": -11.22},
+        "camera_up_vector": {"x": -0.31, "y": 0.89, "z": -0.28},
+        "field_of_view": 60
     },
-    "selection": [
-      {
-        "ifc_guid": "product-02861bf2-e483-4e51-a3fc-36cb22c99aea-body",
-        "originating_system": "xeogl",
-        "authoring_tool_id": "xeogl"
-      },
-      {
-        "ifc_guid": "product-82319b0c-466b-442f-be28-094b3a43dd9b-body",
-        "originating_system": "xeogl",
-        "authoring_tool_id": "xeogl"
-      }
-    ]
-  },
-  "snapshot": {
-    "snapshot_type": "png",
-    "snapshot_data": "data:image/png;base64,iVBORw0KG..."
-  }
+    "orthogonal_camera": {
+        "camera_view_point": {"x": 35.40, "y": 21.89, "z": 12.10},
+        "camera_direction": {"x": 10.97, "y": 5.82, "z": -11.22},
+        "camera_up_vector": {"x": -0.31, "y": 0.89, "z": -0.28},
+        "view_to_world_scale": 1
+    },
+    "lines": [],
+    "bitmaps": [],
+    "clipping_planes": [
+        {
+            "location": {"x": 0, "y": 0, "z": 0},
+            "direction": {"x": 0.5, "y": 0, "z": 0.5}
+        }
+    ],
+    "components": {
+        "visibility": {
+            "view_setup_hints": {
+                "spaces_visible": false,
+                "space_boundaries_visible": false,
+                "openings_visible": false
+            },
+            "exceptions": [],
+            "default_visibility": true
+        },
+        "selection": [
+            {
+                "ifc_guid": "product-d5af753d-e8ff-467d-951c-bc66b940831a-body",
+                "originating_system": "xeogl",
+                "authoring_tool_id": "xeogl"
+            },
+            {
+                "ifc_guid": "product-4d959014-d715-4be0-9646-04ddb9384fe7-body",
+                "originating_system": "xeogl",
+                "authoring_tool_id": "xeogl"
+            },
+            {
+                "ifc_guid": "product-42df0fcb-3410-43c8-af51-84653eecbfa3-body",
+                "originating_system": "xeogl",
+                "authoring_tool_id": "xeogl"
+            },
+            {
+                "ifc_guid": "product-05f386ae-4fb9-420a-8bc7-c7b76aa264e6-body",
+                "originating_system": "xeogl",
+                "authoring_tool_id": "xeogl"
+            },
+            {
+                "ifc_guid": "product-bc6847c1-5f7c-48ce-8f58-7834d0f8cc1c-body",
+                "originating_system": "xeogl",
+                "authoring_tool_id": "xeogl"
+            }
+        ]
+    },
+    "snapshot": {
+        "snapshot_type": "png",
+        "snapshot_data": "data:image/png;base64,iVBORw0KGgoA..."
+    }
 }
 ````
 ## Loading a viewpoint
