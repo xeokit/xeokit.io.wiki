@@ -35,6 +35,8 @@ Use an extensible set of tools to create and share custom views and presentation
 
 ## Effects
 
+A white-box API that extends xeogl, allowing you full access to its functionality, including all materials and effects.
+
  * [Skyboxes]()
  * [Ghosting, highlighting, wireframe]()
  * [Physically-based materials]()
