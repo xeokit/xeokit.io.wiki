@@ -19,7 +19,7 @@ To get a BIMServer instance running, follow the [BIMServer Get Started Quick Gui
 
 For this tutorial, we'll upload the Design IFC Model from the [Schependomlaan dataset](http://openbimstandards.org/schependomlaan/) into BIMServer, as explained in the Guide. Once you've uploaded it, take note of its **project ID**.
 
-![](/home/lindsay/xeolabs/xeokit/xeokit.io/img/docs/BIMServerModelsPlugin/schependomlaan.png)
+![](http://xeokit.io/img/docs/BIMServerModelsPlugin/schependomlaan.png)
 
 ## Create a xeokit Viewer
 
