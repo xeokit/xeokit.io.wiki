@@ -11,5 +11,6 @@ Welcome to the wiki for the xeokit-sdk, a software development kit from [xeolabs
 
 * [Loading glTF Models](https://github.com/xeolabs/xeokit.io/wiki/Loading-glTF-Models-into-xeokit)
 * [Loading IFC Models from BIMServer](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)
+* [Loading 3DXML Models](https://github.com/xeolabs/xeokit.io/wiki/Loading-3DXML-Models-into-xeokit)
 * [Saving and Loading BCF Viewpoints](https://github.com/xeolabs/xeokit.io/wiki/Saving-and-Loading-BCF-Viewpoints-in-xeokit)
 * [Developing a Plugin](https://github.com/xeolabs/xeokit.io/wiki/Developing-a-Plugin)
