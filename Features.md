@@ -4,16 +4,16 @@
 * [Built on xeogl]()
 * [Extensible via plugins]()
 * [Loads huge models]()
-* [Source code]()
+* [Source code access]()
 
 ## Model Formats
 
 View and interact with large 3D models right in your browser, loading multiple models from several formats.
 
-* [BIMServer]()
-* [glTF]()
+* [BIMServer](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)
+* [glTF](https://github.com/xeolabs/xeokit.io/wiki/Loading-glTF-Models-into-xeokit)
 * [OBJ]()
-* [3DXML]()
+* [3DXML](https://github.com/xeolabs/xeokit.io/wiki/Loading-3DXML-Models-into-xeokit)
 * [STL]()
 * [and more..]()
 
