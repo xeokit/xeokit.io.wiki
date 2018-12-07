@@ -1,4 +1,4 @@
-![](http://xeokit.io/img/docs/BIMServerModelsPlugin/bimsurfer.png)
+![](http://xeokit.io/img/docs/BIMServerModelsPlugin/bimsurfer-logo.gif)
 
 ## Contents
 - [Introduction](#introduction)
