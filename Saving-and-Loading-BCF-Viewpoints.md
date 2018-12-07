@@ -1,6 +1,6 @@
 The BIM Collaboration Format (BCF) is a buildingSMART standard that defines an interface for exchanging information between BIM software systems, usually to raise issues, provide answers and make comments about a building model.  
 
-In this tutorial you'll learn how to use the xeokit SDK's [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) to save a JSON BCF viewpoint from one xeokit [Viewer](http://xeokit.io/docs/class/viewer/Viewer/Viewer.js~Viewer.html), and then load it into a second xeokit Viewer.
+In this tutorial you'll learn how to use the xeokit SDK's [BCFViewpointsPlugin](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html) to save a JSON BCF viewpoint from one [Viewer](http://xeokit.io/docs/class/viewer/Viewer/Viewer.js~Viewer.html), and then load it into a second Viewer.
 
 The BCFViewpointsPlugin's viewpoints conform to the [BCF Version 2.1](https://github.com/buildingSMART/BCF-API) specification.
 
