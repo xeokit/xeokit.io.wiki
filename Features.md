@@ -11,7 +11,7 @@ View and interact with large 3D models right in your browser, loading multiple m
 
 ## Tools for 
 
-Using an extensible set of tools to create and share custom views and presentations.
+Use an extensible set of tools to create and share custom views and presentations.
 
  * [Annnotations]()
  * [Cross Sections]()
