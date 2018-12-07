@@ -26,7 +26,7 @@ Use an extensible set of tools to create and share custom views and presentation
 
  * [Annnotations]()
  * [Cross Sections]()
- * [Camera Animation Paths]()
+ * [Camera Animation]()
  * [BCF Viewpoints]()
  * [Bookmarks]()
  * [Canvas snapshots]()
