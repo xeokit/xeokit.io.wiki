@@ -1,6 +1,6 @@
 ## SDK
 
-An extensible software development kit for developing high-performance Web-based 3D visualization apps for engineering and BIM.
+An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
 
 * [Runs on WebGL 1]()
 * [Built on xeogl]()
