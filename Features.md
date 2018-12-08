@@ -7,7 +7,7 @@ An extensible software development kit for developing high-performance Web-based
 | **Built on xeogl**           | A whitebox framework that extends the open source [xeogl](http://xeogl.org) visualization library, while giving you full access to the xeogl API | [More info]() |
 | **WebGL 1**         | You get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms |  More info |
 | **ECMA 6**       | Modern JavaScript that makes the codebase cleaner and easier to extend | More info |
-| **Extensible**  | Has a growing library of plugins to accelerate development of solutions for BIM and engineering| More info |
+| **Extensible**  | Includes a library of plugins to accelerate development of solutions for BIM and engineering| More info |
 | **Huge models**       | Uses techniques like geometry batching, instancing and quantization to load and render hude models |  More info |
 | **Source code**        | You get the source code, giving you the power to tweak the SDK if neccessary|
 | **EULA License** | See [License]() | More info |
