@@ -12,7 +12,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 - [Effects](#effects)
 - [Support](#support)
 
-## SDK
+## Software Development Kit
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
