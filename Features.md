@@ -23,6 +23,8 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 
 ## Supported Model Formats
 
+![](https://xeokit.io/img/docs/XML3DModelsPlugin/gear-static-squashed.gif)
+
 | Format  | Description | Info |
 |:--------------------------- | :------------- | :-------- |
 | **BIMServer**       | Load large BIM models from the leading open source IFC data server. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html)|
