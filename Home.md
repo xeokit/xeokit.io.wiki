@@ -1,4 +1,4 @@
-**xeokit** is a software development kit from [xeolabs](http://xeolabs.com) for developing high-performance Web-based 3D solutions for engineering and BIM. 
+**xeokit** is a software development kit from [xeolabs](http://xeolabs.com) for developing high-detail Web-based 3D solutions for engineering and BIM. 
 
 * [Website](http://xeokit.io)
 * [Features](https://github.com/xeolabs/xeokit.io/wiki/Features)
