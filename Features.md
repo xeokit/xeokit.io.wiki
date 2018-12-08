@@ -1,4 +1,4 @@
-![](http://xeokit.io/img/docs/GLTFModelsPlugin/officePlan.png)
+![](http://xeokit.io/img/docs/OBJModelsPlugin/sportsCar.png)
 
 **xeokit** is a software development kit from [xeolabs](http://xeolabs.com) for developing Web-based 3D applications for engineering and BIM.
 
