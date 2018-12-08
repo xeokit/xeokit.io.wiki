@@ -8,7 +8,7 @@
 
 An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
 
-| Feature<br> <img src="https://xeokit.io/img/docs/common/spacer.png" style="width:200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+| Feature<br>-------------------------------  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
 | **Built on xeogl**           | A whitebox framework that extends the open source [xeogl](http://xeogl.org) visualization library, while giving you full access to the xeogl API. | [More info]() |
 | **WebGL 1**         | You get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms. |  More info |
@@ -22,7 +22,7 @@ An extensible software development kit for developing high-performance Web-based
 
 View and interact with large 3D models right in your browser. Load multiple models from several different formats.
 
-| Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+| Format<br>-------------------------------  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
 | **BIMServer** | Load large BIM models from the leading open source IFC data server. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html)|
 | **glTF** | A royalty-free format for efficient transmission and loading of 3D models that minimizes size and provides an extensible, common publishing format for 3D content tools. | [Docs](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) | |
@@ -34,7 +34,7 @@ View and interact with large 3D models right in your browser. Load multiple mode
 
 Nn extensible set of tools to create and share custom views and presentations.
 
-| Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+| Format<br>-------------------------------  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
 | **BCF Viewpoints** | Exchange information between BIM software systems, to raise issues, provide answers and make comments about a building model. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Saving-and-Loading-BCF-Viewpoints-in-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html)|
 | **Annotations** | Pin notes onto your 3D models. |[Docs](http://xeokit.io/docs/class/viewer/plugins/AnnotationsPlugin/AnnotationsPlugin.js~AnnotationsPlugin.html)|
@@ -48,7 +48,7 @@ Nn extensible set of tools to create and share custom views and presentations.
 
 A white-box API that extends xeogl, allowing you full access to its functionality, including all materials and effects.
 
-| Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+| Format<br>-------------------------------  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
 | **WebVR** | | (Coming soon) |
 | **Skyboxes** | Use skyboxes to create a background for your models. ||
@@ -58,6 +58,6 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 
 ## Support
 
-| Feature <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+| Feature<br>-------------------------------  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
 | Commercial support | Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation. | Contact: [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) |
