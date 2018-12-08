@@ -2,6 +2,7 @@
 - [Model Formats](#model-formats)
 - [Tools](#tools)
 - [Effects](#effects)
+- [Support](#support)
 
 ## SDK
 
@@ -34,24 +35,28 @@ View and interact with large 3D models right in your browser. Load multiple mode
 
 Nn extensible set of tools to create and share custom views and presentations.
 
- * [Annotations]()
- * [Cross Sections]()
- * [Camera Animation]()
- * [BCF Viewpoints]()
- * [Bookmarks]()
- * [Canvas snapshots]()
- * [First-person camera]()
- * [3D Picking, raycasting]()
+| Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+|:--------------------------- | :------------- | :-------- |
+| **Annotations** | ||
+| **Cross Sections** | ||
+| **Camera Animation** | ||
+| **BCF Viewpoints** | ||
+| **Bookmarks** | ||
+| **Snapshots** | ||
+| **First-person camera** | ||
+| **3D Picking, raycasting** | ||
 
 ## Effects
 
 A white-box API that extends xeogl, allowing you full access to its functionality, including all materials and effects.
 
- * [WebVR]()
- * [Skyboxes]()
- * [Wireframe, ghosting, highlighting]()
- * [Physically-based materials]()
- * [Dynamic Light Sources]()
+| Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+|:--------------------------- | :------------- | :-------- |
+| **WebVR** | ||
+| **Skyboxes** | ||
+| **Wireframe, ghosting, highlighting** | ||
+| **Physically-based materials** | ||
+| **Dynamic Light Sources** | ||
 
 ## Support
 
