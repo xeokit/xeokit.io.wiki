@@ -21,7 +21,7 @@ View and interact with large 3D models right in your browser. Load multiple mode
 | **BIMServer** | Load IFC models from [BIMServer](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit) | |
 | **glTF** | A royalty-free format for efficient transmission and loading of 3D models that minimizes size and provides an extensible, common publishing format for 3D content tools. | [More info](https://github.com/xeolabs/xeokit.io/wiki/Loading-glTF-Models-into-xeokit) | |
 | **OBJ** | A common format useful for simple geometries | More info |
-| **3DXML** | Load models authored in CAD applications such as SolidWorks | [More info..](https://github.com/xeolabs/xeokit.io/wiki/Loading-3DXML-Models-into-xeokit) |
+| **3DXML** | Load models authored in CAD applications such as SolidWorks | [More info](https://github.com/xeolabs/xeokit.io/wiki/Loading-3DXML-Models-into-xeokit) |
 | **STL** | [STL]() | |
 
 
