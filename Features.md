@@ -62,4 +62,4 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 
 | Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
-| Commercial support | Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation. | [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) |
+| Commercial support | Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation. | Contact: [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) |
