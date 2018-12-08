@@ -1,12 +1,12 @@
 **xeokit** is an extensible software development kit from [xeolabs](http://xeolabs.com) for developing high-detail Web-based 3D visualizations for engineering and BIM.
 
-- [Software Development Kit](#software-development-kit)
+- [SDK](#sdk)
 - [Model Formats](#model-formats)
 - [Tools](#tools)
 - [Effects](#effects)
 - [Support](#support)
 
-## Software Development Kit
+## SDK
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
