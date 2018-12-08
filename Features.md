@@ -10,12 +10,12 @@ An extensible software development kit for developing high-performance Web-based
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
-| **Built on xeogl**  | A whitebox framework that extends the open source [xeogl](http://xeogl.org) visualization library, while giving you full access to the xeogl API. | [More info]() |
+| **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
+| **Scalable**     | Uses techniques like geometry batching, instancing and quantization to load and render huge models. |  More info |
+| **xeogl**  | A whitebox framework that extends the open source [xeogl](http://xeogl.org) 3D visualization library, while exposing full access to the xeogl API. | [More info]() |
 | **WebGL 1**         | You get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms. |  More info |
 | **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. | More info |
-| **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
-| **Huge models**     | Uses techniques like geometry batching, instancing and quantization to load and render huge models. |  More info |
-| **Source code**     | You get the source code, giving you the power to tweak the SDK if neccessary | |
+| **Source**     | You get the source code, giving you the power to tweak the SDK if neccessary | |
 | **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [More info](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
 ## Model Formats
@@ -39,10 +39,10 @@ Nn extensible set of tools to create and share custom views and presentations.
 | **BCF** | Exchange BCF viewpoints between BIM software systems, to raise issues, provide answers and make comments about a building model. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Saving-and-Loading-BCF-Viewpoints-in-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html)|
 | **Annotations** | Pin notes onto your 3D models. |[Docs](http://xeokit.io/docs/class/viewer/plugins/AnnotationsPlugin/AnnotationsPlugin.js~AnnotationsPlugin.html)|
 | **Cross Sections** | Create cross-section planes to reveal inner structures. |[Docs](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html)|
-| **Camera Animation** | Fly the camera to look at objects, animate the camera long paths, switch between different projections, animate along paths for walk-throughs. ||
+| **Camera** | Fly the camera to look at objects, animate the camera long paths, switch between different projections, animate along paths for walk-throughs. ||
 | **Bookmarks** | Load and save the entire state of your viewer and its plugins as JSON bookmarks. ||
 | **Snapshots** | Capture snapshots of your viewer canvas as JPEG, PNG or GIF. ||
-| **3D Picking** | Select objects and surface positions using mouse or 3D ray-intersections. ||
+| **Picking** | Select objects and 3D surface positions using mouse or 3D ray-intersections. ||
 
 ## Effects
 
@@ -52,9 +52,9 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 |:--------------------------- | :------------- | :-------- |
 | **WebVR** | | (Coming soon) |
 | **Skyboxes** | Use skyboxes to create backgrounds for your models. ||
-| **Emphasis effects** | X-ray views, highlighting and wireframing. ||
-| **Physical materials** | Physically-based rendering for realistic previews.||
-| **Dynamic Lights** | Unlimited dynamic light sources. ||
+| **Emphasis** | X-ray views, highlighting and wireframing. ||
+| **Materials** | Physically-based rendering for realistic previews. Lambert and Blinn/Phong rendering for massive models.||
+| **Lights** | Unlimited dynamic light sources, image-based lighting. ||
 
 ## Support
 
