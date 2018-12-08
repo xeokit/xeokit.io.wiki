@@ -1,6 +1,6 @@
 ![](https://xeokit.io/img/docs/XML3DModelsPlugin/gear-static-squashed.gif)
 
-# Welcome to the xeokit wiki
+# Welcome to the xeokit wiki!
 
 [xeokit](http://xeokit.io) is a software development kit from [xeolabs](http://xeolabs.com) for developing high-detail Web-based 3D solutions for engineering and BIM. 
 
