@@ -8,7 +8,7 @@
 
 An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
 
-| Feature ![img](assets/some-image-n1.png){width=200px} | Description | Info |
+| Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
 | **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
 | **Huge models**     | Uses techniques like geometry batching, instancing and quantization to load and render highly detailed models. |  More info |
