@@ -9,7 +9,7 @@
 * [Documentation](http://xeokit.io/docs/)
 * [License](https://github.com/xeolabs/xeokit.io/wiki/License)
 
-## Tutorials
+# Tutorials
 
 * [Loading IFC Models from BIMServer](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)
 * [Saving and Loading BCF Viewpoints](https://github.com/xeolabs/xeokit.io/wiki/Saving-and-Loading-BCF-Viewpoints-in-xeokit)
