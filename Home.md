@@ -1,4 +1,4 @@
-![](https://xeokit.io/img/docs/XML3DModelsPlugin/gear-static-squashed.gif)
+![](https://xeokit.io/img/docs/GLTFModelsPlugin/officePlan.gif)
 
 # Welcome to the xeokit wiki
 
