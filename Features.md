@@ -2,12 +2,15 @@
 
 An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
 
-* [Built on xeogl]()
-* [Runs on WebGL 1]()
-* [Written in ECMA6]()
-* [Extensible via plugins]()
-* [Loads huge models]()
-* [Full source code]()
+| Tables        | Are           |
+| ------------- |:-------------:|
+|**Built on xeogl** | xeokit SDK is a whitebox framework that extends [xeogl](http://xeogl.org), while giving you full access to the xeogl API |
+| **Runs on WebGL 1** | you get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms | 
+| **Written in ECMA 6** | Modern JavaScript that makes the codebase cleaner and easier to extend |
+| **Extensible via plugins** | has a growing library of plugins to accelerate development of solutions for BIM and engineering|
+| **Loads huge models** | uses techniques like geometry batching, instancing and quantization to load and render hude models | 
+| **Full source code** | you get the source code, giving you the power to tweak the SDK if neccessary|
+
 * [EULA License]()
 
 ## Model Formats
