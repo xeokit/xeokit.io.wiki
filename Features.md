@@ -26,10 +26,9 @@ View and interact with large 3D models right in your browser. Load multiple mode
 |:--------------------------- | :------------- | :-------- |
 | **BIMServer** | Load large BIM models from the leading open source IFC data server. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html)|
 | **glTF** | A royalty-free format for efficient transmission and loading of 3D models that minimizes size and provides an extensible, common publishing format for 3D content tools. | [Docs](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) | |
-| **OBJ** | A common 3D format useful for simple geometries | [Tutorial]()<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) |
-| **3DXML** | Load CAD models authored in design applications such as SolidWorks | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Loading-3DXML-Models-into-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/XML3DModelsPlugin/XML3DModelsPlugin.js~XML3DModelsPlugin.html) |
-| **STL** |  A file format used to represent 3D CAD models in stereolithography and other solid freeform fabrication technologies | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Loading-STL-Models-into-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/STLModelsPlugin/STLModelsPlugin.js~STLModelsPlugin.html) |
-
+| **OBJ** | A common 3D format useful for simple geometries | [Docs](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) |
+| **3DXML** | Load CAD models authored in design applications such as SolidWorks | [Docs](http://xeokit.io/docs/class/viewer/plugins/XML3DModelsPlugin/XML3DModelsPlugin.js~XML3DModelsPlugin.html) |
+| **STL** |  A file format used to represent 3D CAD models in stereolithography and other solid freeform fabrication technologies | [Docs](http://xeokit.io/docs/class/viewer/plugins/STLModelsPlugin/STLModelsPlugin.js~STLModelsPlugin.html) |
 
 ## Tools
 
@@ -37,14 +36,13 @@ Nn extensible set of tools to create and share custom views and presentations.
 
 | Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
-| **Annotations** | ||
-| **Cross Sections** | ||
-| **Camera Animation** | ||
-| **BCF Viewpoints** | ||
-| **Bookmarks** | ||
-| **Snapshots** | ||
-| **First-person camera** | ||
-| **3D Picking, raycasting** | ||
+| **BCF Viewpoints** | Exchange information between BIM software systems, to raise issues, provide answers and make comments about a building model. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Saving-and-Loading-BCF-Viewpoints-in-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html)|
+| **Annotations** | Pin notes onto your 3D models. |[Docs](http://xeokit.io/docs/class/viewer/plugins/AnnotationsPlugin/AnnotationsPlugin.js~AnnotationsPlugin.html)|
+| **Cross Sections** | Create cross-section planes to reveal inner structures. |[Docs](http://xeokit.io/docs/class/viewer/plugins/ClipsPlugin/ClipsPlugin.js~ClipsPlugin.html)|
+| **Camera Animation** | Fly the camera to look at objects, animate the camera long paths, switch between different projections, animate along paths for walk-throughs. ||
+| **Bookmarks** | Load and save the entire state of your viewer and its plugins as JSON bookmarks. ||
+| **Snapshots** | Capture snapshots of your viewer canvas as JPEG, PNG or GIF. ||
+| **3D Picking, raycasting** | Select objects and surface positions using mouse or 3D ray-intersections. ||
 
 ## Effects
 
@@ -52,11 +50,11 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 
 | Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
-| **WebVR** | ||
-| **Skyboxes** | ||
-| **Wireframe, ghosting, highlighting** | ||
-| **Physically-based materials** | ||
-| **Dynamic Light Sources** | ||
+| **WebVR** | | (Coming soon) |
+| **Skyboxes** | Use skyboxes to create a background for your models. ||
+| **Wireframe, ghosting, highlighting** | Emphasise objects using x-ray views, highlighting and wireframing. ||
+| **Physically-based materials** | In addition to efficient Lambertian and Blinn/Phong shading, you also get xeogl's physically-based metallic/roughness and specular/glossiness materials system,  useful for realistic previews.||
+| **Dynamic Light Sources** | Unlimited number of light sources that can be dynamically animated. ||
 
 ## Support
 
