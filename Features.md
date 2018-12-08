@@ -5,7 +5,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 ## Contents
 
 - [SDK](#sdk)
-- [Model Formats](#model-formats)
+- [Supported Model Formats](#supported-model-formats)
 - [Tools](#tools)
 - [Effects](#effects)
 - [Support](#support)
@@ -21,7 +21,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 | **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. |  |
 | **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [License](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
-## Model Formats
+## Supported Model Formats
 
 | Format  | Description | Info |
 |:--------------------------- | :------------- | :-------- |
