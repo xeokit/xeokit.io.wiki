@@ -1,4 +1,4 @@
-Welcome to the wiki for the xeokit-sdk, a software development kit from [xeolabs](http://xeolabs.com) for developing high-performance Web-based 3D visualization apps on [xeogl](http://xeogl.org).
+**xeokit** is a software development kit from [xeolabs](http://xeolabs.com) for developing Web-based 3D applications for engineering and BIM. The SDK is based on [xeogl](http://xeolabs.com) and comes with a library of plugins for rapidly building 3D solutions that run in all major browsers on both desktop and mobile platforms.
 
 * [Website](http://xeokit.io)
 * [Features](https://github.com/xeolabs/xeokit.io/wiki/Features)
