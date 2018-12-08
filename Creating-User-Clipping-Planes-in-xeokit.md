@@ -1,8 +1,0 @@
-
-
-## Contents
-
-
-## Introduction
-
-## Conclusion
