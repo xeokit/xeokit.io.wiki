@@ -2,7 +2,7 @@
 
 An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
 
-| Feature ![](http://xeokit.io/img/docs/common/spacer.png) | Description |
+| ![](http://xeokit.io/img/docs/common/spacer.png) | Description |
 |:--------------------------- | :------------- |
 | **Built on xeogl**           | xeokit SDK is a whitebox framework that extends [xeogl](http://xeogl.org), while giving you full access to the xeogl API |
 | **WebGL 1**         | You get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms | 
