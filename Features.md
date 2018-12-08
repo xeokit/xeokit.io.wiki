@@ -10,7 +10,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 - [Effects](#effects)
 - [Support](#support)
 
-# SDK
+## SDK
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -21,7 +21,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 | **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. |  |
 | **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [License](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
-# Supported Model Formats
+## Supported Model Formats
 
 | Format  | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -31,7 +31,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 | **3DXML** | Load CAD models authored in design applications such as SolidWorks | [Docs](http://xeokit.io/docs/class/viewer/plugins/XML3DModelsPlugin/XML3DModelsPlugin.js~XML3DModelsPlugin.html) |
 | **STL** |  A file format used to represent 3D CAD models in stereolithography and other solid freeform fabrication technologies | [Docs](http://xeokit.io/docs/class/viewer/plugins/STLModelsPlugin/STLModelsPlugin.js~STLModelsPlugin.html) |
 
-# Tools
+## Tools
 
 | Tool  | Description  | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -43,7 +43,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 | **Snapshots** | Capture snapshots of your viewer canvas as JPEG, PNG or GIF. ||
 | **Picking** | Select objects and 3D surface positions using mouse or 3D ray-intersections. ||
 
-# Effects
+## Effects
 
 | Format | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -52,7 +52,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 | **Realistic materials** | Physically-based rendering for realistic previews. Lambert and Blinn/Phong rendering for massive models.||
 | **Lights** | Unlimited dynamic light sources, image-based lighting. ||
 
-# Support
+## Support
 
 Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation.
 <br><br>
