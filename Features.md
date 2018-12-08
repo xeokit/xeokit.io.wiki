@@ -8,8 +8,6 @@
 
 ## Software Development Kit
 
-The SDK makes it easy to develop powerful 3D visualizations that run in all major browsers on a wide range of devices, without in-depth knowledge of WebGL or 3D graphics programming.
-
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
 | **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
@@ -20,12 +18,7 @@ The SDK makes it easy to develop powerful 3D visualizations that run in all majo
 | **Source code**     | You get the source code, giving you the power to tweak the SDK if neccessary | |
 | **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [More info](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
-<br>
-
 ## Model Formats
-
-View and interact with large 3D models right in your browser. Load multiple models from several different formats.
-<br><br>
 
 | Format  | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -35,13 +28,9 @@ View and interact with large 3D models right in your browser. Load multiple mode
 | **3DXML** | Load CAD models authored in design applications such as SolidWorks | [Docs](http://xeokit.io/docs/class/viewer/plugins/XML3DModelsPlugin/XML3DModelsPlugin.js~XML3DModelsPlugin.html) |
 | **STL** |  A file format used to represent 3D CAD models in stereolithography and other solid freeform fabrication technologies | [Docs](http://xeokit.io/docs/class/viewer/plugins/STLModelsPlugin/STLModelsPlugin.js~STLModelsPlugin.html) |
 
-<br>
-
 ## Tools
 
-An extensible set of tools to create and share custom views and presentations.
-
-| Format  | Description  | Info |
+| Tool  | Description  | Info |
 |:--------------------------- | :------------- | :-------- |
 | **BCF** | Exchange BCF viewpoints between BIM software systems, to raise issues, provide answers and make comments about a building model. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Saving-and-Loading-BCF-Viewpoints-in-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BCFViewpointsPlugin/BCFViewpointsPlugin.js~BCFViewpointsPlugin.html)|
 | **Annotations** | Pin notes onto your 3D models. |[Docs](http://xeokit.io/docs/class/viewer/plugins/AnnotationsPlugin/AnnotationsPlugin.js~AnnotationsPlugin.html)|
@@ -51,11 +40,7 @@ An extensible set of tools to create and share custom views and presentations.
 | **Snapshots** | Capture snapshots of your viewer canvas as JPEG, PNG or GIF. ||
 | **Picking** | Select objects and 3D surface positions using mouse or 3D ray-intersections. ||
 
-<br>
-
 ## Effects
-
-A white-box API that extends xeogl, allowing you full access to its functionality, including all materials and effects.
 
 | Format | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -65,9 +50,7 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 | **Realistic materials** | Physically-based rendering for realistic previews. Lambert and Blinn/Phong rendering for massive models.||
 | **Lights** | Unlimited dynamic light sources, image-based lighting. ||
 
-<br>
-
-# Support
+## Support
 
 Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation.
 <br><br>
