@@ -10,13 +10,13 @@ An extensible software development kit for developing high-performance Web-based
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
-| **Built on xeogl**           | A whitebox framework that extends the open source [xeogl](http://xeogl.org) visualization library, while giving you full access to the xeogl API. | [More info]() |
+| **Built on xeogl**  | A whitebox framework that extends the open source [xeogl](http://xeogl.org) visualization library, while giving you full access to the xeogl API. | [More info]() |
 | **WebGL 1**         | You get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms. |  More info |
-| **ECMA 6**       | A clean and extensible codebase written in modern JavaScript. | More info |
-| **Extensible**  | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
-| **Huge models**       | Uses techniques like geometry batching, instancing and quantization to load and render huge models. |  More info |
-| **Source code**        | You get the source code, giving you the power to tweak the SDK if neccessary | |
-| **License** | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [More info](https://github.com/xeolabs/xeokit.io/wiki/License) |
+| **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. | More info |
+| **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
+| **Huge models**     | Uses techniques like geometry batching, instancing and quantization to load and render huge models. |  More info |
+| **Source code**     | You get the source code, giving you the power to tweak the SDK if neccessary | |
+| **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [More info](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
 ## Model Formats
 
@@ -24,7 +24,7 @@ View and interact with large 3D models right in your browser. Load multiple mode
 
 | Format  | Description | Info |
 |:--------------------------- | :------------- | :-------- |
-| **BIMServer** | Load large BIM models from the leading open source IFC data server. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html)|
+| **BIMServer**       | Load large BIM models from the leading open source IFC data server. | [Tutorial](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)<br>[Docs](http://xeokit.io/docs/class/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js~BIMServerModelsPlugin.html)|
 | **glTF** | A royalty-free format for efficient transmission and loading of 3D models that minimizes size and provides an extensible, common publishing format for 3D content tools. | [Docs](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) | |
 | **OBJ** | A common 3D format useful for simple geometries | [Docs](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) |
 | **3DXML** | Load CAD models authored in design applications such as SolidWorks | [Docs](http://xeokit.io/docs/class/viewer/plugins/XML3DModelsPlugin/XML3DModelsPlugin.js~XML3DModelsPlugin.html) |
@@ -51,13 +51,13 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 | Format | Description | Info |
 |:--------------------------- | :------------- | :-------- |
 | **WebVR** | | (Coming soon) |
-| **Skyboxes** | Use skyboxes to create a background for your models. ||
-| **Wireframe, ghosting, highlighting** | Emphasise objects using x-ray views, highlighting and wireframing. ||
-| **Physically-based materials** | In addition to efficient Lambertian and Blinn/Phong shading, you also get xeogl's physically-based metallic/roughness and specular/glossiness materials system,  useful for realistic previews.||
-| **Dynamic Lights** | Unlimited number of light sources that can be dynamically animated. ||
+| **Skyboxes** | Use skyboxes to create backgrounds for your models. ||
+| **Emphasis effects** | X-ray views, highlighting and wireframing. ||
+| **Physical materials** | Physically-based rendering for realistic previews.||
+| **Dynamic Lights** | Unlimited dynamic light sources. ||
 
 ## Support
 
-| Feature<br>-------------------------------  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
+| Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
 | Commercial support | Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation. | Contact: [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) |
