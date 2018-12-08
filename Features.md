@@ -4,7 +4,7 @@ An extensible software development kit for developing high-performance Web-based
 
 | Feature                     | Description           |
 |:--------------------------- | :------------- |
-|**Built on xeogl**           | xeokit SDK is a whitebox framework that extends [xeogl](http://xeogl.org), while giving you full access to the xeogl API |
+| <p>**Built on xeogl**</p>           | xeokit SDK is a whitebox framework that extends [xeogl](http://xeogl.org), while giving you full access to the xeogl API |
 | **WebGL 1**         | you get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms | 
 | **ECMA 6**       | Modern JavaScript that makes the codebase cleaner and easier to extend |
 | **Extensible**  | has a growing library of plugins to accelerate development of solutions for BIM and engineering|
