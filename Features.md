@@ -6,7 +6,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 
 # Contents
 
-- [SDK](#sdk)
+- [Software Development Kit](#software-development-kit)
 - [Supported Model Formats](#supported-model-formats)
 - [Tools](#tools)
 - [Effects](#effects)
