@@ -1,4 +1,4 @@
-![](http:///xeokit.io/img/gear.gif)
+![](https://xeokit.io/img/gear.gif)
 
 **xeokit** is a software development kit from [xeolabs](http://xeolabs.com) for developing high-detail Web-based 3D solutions for engineering and BIM. 
 
