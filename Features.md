@@ -1,12 +1,15 @@
-- [SDK](#sdk)
+**xeokit** is an extensible software development kit from [xeolabs](http://xeolabs.com) for developing high-performance Web-based 3D visualizations for engineering and BIM.
+
+- [Software Development Kit](#software-development-kit)
 - [Model Formats](#model-formats)
 - [Tools](#tools)
 - [Effects](#effects)
 - [Support](#support)
 
+
 # Software Development Kit
 
-An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
+The SDK makes it easy to develop powerful 3D visualizations that run in all major browsers on a wide range of devices, without in-depth knowledge of WebGL or 3D graphics programming.
 <br><br>
 
 | Feature | Description | Info |
@@ -18,6 +21,8 @@ An extensible software development kit for developing high-performance Web-based
 | **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. | More info |
 | **Source code**     | You get the source code, giving you the power to tweak the SDK if neccessary | |
 | **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [More info](https://github.com/xeolabs/xeokit.io/wiki/License) |
+
+<br>
 
 # Model Formats
 
@@ -31,6 +36,8 @@ View and interact with large 3D models right in your browser. Load multiple mode
 | **OBJ** | A common 3D format useful for simple geometries | [Docs](http://xeokit.io/docs/class/viewer/plugins/GLTFModelsPlugin/GLTFModelsPlugin.js~GLTFModelsPlugin.html) |
 | **3DXML** | Load CAD models authored in design applications such as SolidWorks | [Docs](http://xeokit.io/docs/class/viewer/plugins/XML3DModelsPlugin/XML3DModelsPlugin.js~XML3DModelsPlugin.html) |
 | **STL** |  A file format used to represent 3D CAD models in stereolithography and other solid freeform fabrication technologies | [Docs](http://xeokit.io/docs/class/viewer/plugins/STLModelsPlugin/STLModelsPlugin.js~STLModelsPlugin.html) |
+
+<br>
 
 # Tools
 
@@ -47,6 +54,8 @@ An extensible set of tools to create and share custom views and presentations.
 | **Snapshots** | Capture snapshots of your viewer canvas as JPEG, PNG or GIF. ||
 | **Picking** | Select objects and 3D surface positions using mouse or 3D ray-intersections. ||
 
+<br>
+
 # Effects
 
 A white-box API that extends xeogl, allowing you full access to its functionality, including all materials and effects.
@@ -60,8 +69,10 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 | **Realistic materials** | Physically-based rendering for realistic previews. Lambert and Blinn/Phong rendering for massive models.||
 | **Lights** | Unlimited dynamic light sources, image-based lighting. ||
 
+<br>
+
 # Support
 
-| Feature | Description | Info |
-|:--------------------------- | :------------- | :-------- |
-| **Commercial support** | Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation. | Contact: [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) |
+Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation.
+<br><br>
+Contact [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) to discuss options.
