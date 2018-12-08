@@ -6,11 +6,9 @@
 - [Effects](#effects)
 - [Support](#support)
 
-
-# Software Development Kit
+## Software Development Kit
 
 The SDK makes it easy to develop powerful 3D visualizations that run in all major browsers on a wide range of devices, without in-depth knowledge of WebGL or 3D graphics programming.
-<br><br>
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -24,7 +22,7 @@ The SDK makes it easy to develop powerful 3D visualizations that run in all majo
 
 <br>
 
-# Model Formats
+## Model Formats
 
 View and interact with large 3D models right in your browser. Load multiple models from several different formats.
 <br><br>
@@ -39,10 +37,9 @@ View and interact with large 3D models right in your browser. Load multiple mode
 
 <br>
 
-# Tools
+## Tools
 
 An extensible set of tools to create and share custom views and presentations.
-<br><br>
 
 | Format  | Description  | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -56,10 +53,9 @@ An extensible set of tools to create and share custom views and presentations.
 
 <br>
 
-# Effects
+## Effects
 
 A white-box API that extends xeogl, allowing you full access to its functionality, including all materials and effects.
-<br><br>
 
 | Format | Description | Info |
 |:--------------------------- | :------------- | :-------- |
