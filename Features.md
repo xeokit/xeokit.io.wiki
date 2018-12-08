@@ -19,7 +19,7 @@ View and interact with large 3D models right in your browser. Load multiple mode
 | Format <img src="https://xeokit.io/img/docs/common/spacer.png" width="200px">  | Description <br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> | Info<br><img src="https://xeokit.io/img/docs/common/spacer.png" width="200px"> |
 |:--------------------------- | :------------- | :-------- |
 | **BIMServer** | Load large BIM models from the leading open source IFC data server. | [More info](https://github.com/xeolabs/xeokit.io/wiki/Loading-Models-from-BIMServer-into-xeokit)|
-| **glTF** | A royalty-free format for efficient transmission and loading of 3D models that minimizes size and provides an extensible, common publishing format for 3D content tools. | [Info &gt;&gt;](https://github.com/xeolabs/xeokit.io/wiki/Loading-glTF-Models-into-xeokit) | |
+| **glTF** | A royalty-free format for efficient transmission and loading of 3D models that minimizes size and provides an extensible, common publishing format for 3D content tools. | [More info](https://github.com/xeolabs/xeokit.io/wiki/Loading-glTF-Models-into-xeokit) | |
 | **OBJ** | A common 3D format useful for simple geometries | [More info]() |
 | **3DXML** | Load CAD models authored in design applications such as SolidWorks | [More info](https://github.com/xeolabs/xeokit.io/wiki/Loading-3DXML-Models-into-xeokit) |
 | **STL** |  A file format used to represent 3D CAD models in stereolithography and other solid freeform fabrication technologies | [More info]() |
