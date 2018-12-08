@@ -8,7 +8,7 @@
 
 An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
 
-| Feature | Description | Info |
+| Feature  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Description | Info |
 |:--------------------------- | :------------- | :-------- |
 | **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
 | **Huge models**     | Uses techniques like geometry batching, instancing and quantization to load and render highly detailed models. |  More info |
@@ -60,4 +60,4 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
-| Commercial support | Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation. | Contact: [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) |
+| **Commercial support** | Need one-to-one support? We can help you. We have options to help you based on an hourly rate, case-based, or even partnerships on exploitation. | Contact: [lindsay.kay@xeolabs.com](mailto:lindsay.kay@xeolabs.com) |
