@@ -45,7 +45,6 @@
 
 | Format | Description | Info |
 |:--------------------------- | :------------- | :-------- |
-| **WebVR** | | (Coming soon) |
 | **Skyboxes** | Use skyboxes to create backgrounds for your models. ||
 | **Emphasis effects** | X-ray views, highlighting and wireframing. ||
 | **Realistic materials** | Physically-based rendering for realistic previews. Lambert and Blinn/Phong rendering for massive models.||
