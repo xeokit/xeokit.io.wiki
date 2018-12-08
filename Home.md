@@ -1,4 +1,4 @@
-![](https://xeokit.io/img/docs/GLTFModelsPlugin/officePlan.png)
+![](http://xeokit.io/img/docs/GLTFModelsPlugin/officePlan.png)
 
 # Welcome to the xeokit wiki
 
