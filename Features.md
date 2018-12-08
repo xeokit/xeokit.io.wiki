@@ -4,9 +4,10 @@
 - [Effects](#effects)
 - [Support](#support)
 
-## Software Development Kit
+# Software Development Kit
 
 An extensible software development kit for developing high-performance Web-based 3D visualizations for engineering and BIM.
+<br><br>
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -18,9 +19,10 @@ An extensible software development kit for developing high-performance Web-based
 | **Source code**     | You get the source code, giving you the power to tweak the SDK if neccessary | |
 | **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [More info](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
-## Model Formats
+# Model Formats
 
 View and interact with large 3D models right in your browser. Load multiple models from several different formats.
+<br><br>
 
 | Format  | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -30,9 +32,10 @@ View and interact with large 3D models right in your browser. Load multiple mode
 | **3DXML** | Load CAD models authored in design applications such as SolidWorks | [Docs](http://xeokit.io/docs/class/viewer/plugins/XML3DModelsPlugin/XML3DModelsPlugin.js~XML3DModelsPlugin.html) |
 | **STL** |  A file format used to represent 3D CAD models in stereolithography and other solid freeform fabrication technologies | [Docs](http://xeokit.io/docs/class/viewer/plugins/STLModelsPlugin/STLModelsPlugin.js~STLModelsPlugin.html) |
 
-## Tools
+# Tools
 
-Nn extensible set of tools to create and share custom views and presentations.
+An extensible set of tools to create and share custom views and presentations.
+<br><br>
 
 | Format  | Description  | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -44,9 +47,10 @@ Nn extensible set of tools to create and share custom views and presentations.
 | **Snapshots** | Capture snapshots of your viewer canvas as JPEG, PNG or GIF. ||
 | **Picking** | Select objects and 3D surface positions using mouse or 3D ray-intersections. ||
 
-## Effects
+# Effects
 
 A white-box API that extends xeogl, allowing you full access to its functionality, including all materials and effects.
+<br><br>
 
 | Format | Description | Info |
 |:--------------------------- | :------------- | :-------- |
@@ -56,7 +60,7 @@ A white-box API that extends xeogl, allowing you full access to its functionalit
 | **Realistic materials** | Physically-based rendering for realistic previews. Lambert and Blinn/Phong rendering for massive models.||
 | **Lights** | Unlimited dynamic light sources, image-based lighting. ||
 
-## Support
+# Support
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
