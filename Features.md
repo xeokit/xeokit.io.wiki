@@ -10,13 +10,13 @@
 
 | Feature | Description | Info |
 |:--------------------------- | :------------- | :-------- |
-| **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. | More info |
-| **Huge models**     | Uses techniques like geometry batching, instancing and quantization to load and render highly detailed models. |  More info |
-| **Based on xeogl**  | A whitebox framework that extends the open source [xeogl](http://xeogl.org) 3D visualization library, while exposing full access to the xeogl API. | [More info]() |
-| **WebGL 1**         | You get advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms. |  More info |
-| **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. | More info |
-| **Source code**     | You get the source code, giving you the power to tweak the SDK if neccessary | |
-| **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [More info](https://github.com/xeolabs/xeokit.io/wiki/License) |
+| **Extensible**      | Includes a library of plugins to accelerate development of solutions for BIM and engineering. |  |
+| **Huge models**     | Uses techniques like geometry batching, instancing and quantization to load and render highly detailed models. |   |
+| **Based on xeogl**  | A whitebox framework that extends the open source [xeogl](http://xeogl.org) 3D visualization library, while exposing full access to the xeogl API. |  |
+| **WebGL 1**         | Advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms. |   |
+| **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. |  |
+| **Source code**     | Full source code, giving you the ability to tweak the SDK if neccessary | |
+| **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [License](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
 ## Model Formats
 
@@ -46,7 +46,7 @@
 |:--------------------------- | :------------- | :-------- |
 | **WebVR** | | (Coming soon) |
 | **Skyboxes** | Use skyboxes to create backgrounds for your models. ||
-| **Emphasis** | X-ray views, highlighting and wireframing. ||
+| **Emphasis effects** | X-ray views, highlighting and wireframing. ||
 | **Realistic materials** | Physically-based rendering for realistic previews. Lambert and Blinn/Phong rendering for massive models.||
 | **Lights** | Unlimited dynamic light sources, image-based lighting. ||
 
