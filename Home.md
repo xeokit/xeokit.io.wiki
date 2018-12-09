@@ -6,7 +6,7 @@
 
 ## Sections
 
-* [Features](https://github.com/xeolabs/xeokit.io/wiki/Features)
+* [Features](https://github.com/xeolabs/xeokit.io/wiki/xeokit-Features)
 * [Demos](https://github.com/xeolabs/xeokit.io/wiki/Demos)
 * [Architecture](https://github.com/xeolabs/xeokit.io/wiki/Architecture)
 * [Documentation](http://xeokit.io/docs/)
