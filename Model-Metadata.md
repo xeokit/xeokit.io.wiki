@@ -2,7 +2,7 @@ WIP
 
 ````json
 {
-   "objects: [  
+   "objects": [  
        {  
           "id":65693,
           "name":"opgaand werk",
