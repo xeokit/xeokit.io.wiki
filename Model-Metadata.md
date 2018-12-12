@@ -6,7 +6,8 @@
       "type":"IfcWallStandardCase",
       "guid":"1nOs6Hg0v9fR$sLR1LjIyX",
       "parent":66330,
-      "gid":9635686
+      "gid":9635686,
+      "properties": [ ... ]
    },
    {  
       "id":66330,
