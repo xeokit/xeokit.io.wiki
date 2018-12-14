@@ -16,5 +16,5 @@ purposes. The agreement clarifies the ability for us to incorporate your
 contributions. You only need to complete this once, and then you'll be
 able to contribute to any other of our projects.
 
-* [View contributor workflow](http://xeokit.io/img/wiki/contributors/xeokit-sdk-workflow.png)
+* [View contributor workflow](http://xeokit.io/img/wiki/contributors/xeokit-sdk-contributor-workflow.png)
 * [Read the agreement](http://xeokit.io/img/wiki/contributors/xeokit-sdk-contributor-license-agreement.pdf)
