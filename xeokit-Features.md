@@ -21,7 +21,7 @@ The SDK is based on [xeogl](http://xeogl.org) and comes with a library of plugin
 | **Based on xeogl**  | A whitebox framework that extends the open source [xeogl](http://xeogl.org) 3D visualization library, while exposing full access to the xeogl API. |  |
 | **WebGL 1**         | Advanced rendering techniques for huge models that run in the stable releases of most major browsers on both desktop and mobile platforms. |   |
 | **ECMA 6**          | A clean and extensible codebase written in modern JavaScript. |  |
-| **License**         | Per major version, indefinite duration, source code, unlimited deploys, no redistribution. | [License](https://github.com/xeolabs/xeokit.io/wiki/License) |
+| **License**         | GPL V3 - [get in touch](http://xeolabs.com) for commercial licensing options. | [License](https://github.com/xeolabs/xeokit.io/wiki/License) |
 
 ## Supported Model Formats
 
