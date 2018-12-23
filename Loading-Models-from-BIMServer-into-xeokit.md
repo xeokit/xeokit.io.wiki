@@ -17,22 +17,22 @@ To get a BIMServer instance running, follow the [BIMServer Get Started Quick Gui
 
 ## Upload an IFC Model
 
-For this tutorial, we'll upload the Design IFC Model from the [Schependomlaan dataset](http://openbimstandards.org/schependomlaan/) into BIMServer, as explained in the Guide. Once you've uploaded it, take note of its **project ID**.
+For this tutorial, we'll upload the Design IFC Model from the [Schependomlaan dataset](http://openbimstandards.org/schependomlaan/) into BIMServer, as explained in the Guide. Once you've uploaded it, note its **project ID**.
 
 ![](http://xeokit.io/img/docs/BIMServerModelsPlugin/schependomlaan.png)
 
 ## Create a xeokit Viewer
 
-For this example, we'll assume that our BIMServer is serving content on port ````8082```` and that our new project has ID ````131073````.
+In this example, we'll assume that our BIMServer is serving content on port ````8082```` and that our new project has ID ````131073````.
 
-First, we'll import the BIMServerClient API from the BIMServer itself:
+First, we'll import the BIMServerClient JavaScript API from the BIMServer:
 
 ````javascript
 import BimServerClient from 
     "http://localhost:8082/apps/bimserverjavascriptapi/bimserverclient.js";
 ````
 
-Next, we'll import the xeokit ````Viewer```` and ````BIMServerModelsPlugin```` classes:
+Then import the xeokit ````Viewer```` and ````BIMServerModelsPlugin```` classes:
 
 ````javascript
 import {Viewer} from "./src/viewer/Viewer.js";
@@ -40,7 +40,7 @@ import {BIMServerModelsPlugin} from
     "./src/viewer/plugins/BIMServerModelsPlugin/BIMServerModelsPlugin.js";
 ````
 
-Create a xeokit ````Viewer````:
+Create a xeokit ````Viewer````, binding it a canvas:
 
 ````javascript
 const viewer = new Viewer({
