@@ -1,5 +1,5 @@
 ### Non-commercial use
-**xeokit-sdk** is licenced under the [GPL V3](https://github.com/xeolabs/xeokit-sdk/blob/master/LICENSE.txt) license, which means
+**xeokit-sdk** is licenced under the [Affero GPL V3](https://github.com/xeokit/xeokit-sdk/blob/master/LICENSE.txt) license, which means
 it's free for non-commercial use, in accordance with the license requirements.
 
 ### Commercial use
